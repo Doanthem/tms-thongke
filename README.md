@@ -1,4 +1,3 @@
-# Thống kê TMS (Thanh Hóa + Thọ Xuân)
+# tms-thongke
 
-File `tk.js` là bản dùng chung cho máy tính và điện thoại. Dấu trang "Thống Kê" tự tải bản mới nhất từ đây.
-File không chứa danh sách thợ (danh sách thợ chỉ lưu trên máy của người dùng).
+Đang tạm ngưng. Bản đầy đủ lưu ở nhánh `backup-2026-11-30`.
